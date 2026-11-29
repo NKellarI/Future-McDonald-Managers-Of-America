@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shopper - Technology Choices</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Architecture Documents</a>
+        <a class="btn btn-outline-light btn-sm" href="../index.html">Main Website</a>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <h1 class="text-center">Smart Shopper Technology Choices</h1>
+    <p class="text-center text-muted">Technologies selected for development, deployment, storage, and testing.</p>
+
+    <div class="card shadow-sm my-4">
+        <div class="card-body">
+            <h2>Technology Overview</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>System Area</th>
+                            <th>Technology</th>
+                            <th>Reason for Selection</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Frontend</td>
+                            <td>HTML, CSS, JavaScript, Bootstrap 5</td>
+                            <td>Provides a responsive and accessible web interface.</td>
+                        </tr>
+                        <tr>
+                            <td>Backend</td>
+                            <td>Node.js and Express</td>
+                            <td>Provides server-side application logic and REST API endpoints.</td>
+                        </tr>
+                        <tr>
+                            <td>Database</td>
+                            <td>SQLite</td>
+                            <td>Lightweight relational database that is simple to configure for the prototype.</td>
+                        </tr>
+                        <tr>
+                            <td>Database Access</td>
+                            <td>SQLite database driver and repository functions</td>
+                            <td>Keeps database operations separate from business logic.</td>
+                        </tr>
+                        <tr>
+                            <td>Containerization</td>
+                            <td>Docker</td>
+                            <td>Packages the application and its dependencies in a consistent environment.</td>
+                        </tr>
+                        <tr>
+                            <td>Unit Testing</td>
+                            <td>Jest</td>
+                            <td>Tests individual functions such as grocery total calculations and price comparisons.</td>
+                        </tr>
+                        <tr>
+                            <td>Development Environment</td>
+                            <td>Visual Studio Code</td>
+                            <td>Provides an editor and integrated terminal for development.</td>
+                        </tr>
+                        <tr>
+                            <td>Version Control</td>
+                            <td>Git and GitHub</td>
+                            <td>Supports collaboration, branches, commits, and pull requests.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Database System</h2>
+            <p>Smart Shopper will use SQLite as its database system for the course prototype. SQLite is a relational database that stores information in a local database file. It is lightweight and does not require a separate database server, making it appropriate for a small application that needs to be easy to build and run.</p>
+
+            <p>The database will contain tables for:</p>
+            <ul>
+                <li><strong>Products:</strong> Product names, descriptions, and categories.</li>
+                <li><strong>Stores:</strong> Store names and identifying information.</li>
+                <li><strong>Prices:</strong> Product prices associated with individual stores.</li>
+                <li><strong>Shopping Lists:</strong> Saved lists and their associated items.</li>
+                <li><strong>Shopping List Items:</strong> Products and quantities included in a list.</li>
+            </ul>
+
+            <h5>Single-Tenant or Multi-Tenant?</h5>
+            <p>The prototype will use a single-tenant deployment. One application instance will use its own SQLite database file. This keeps the initial design simple and avoids introducing unnecessary database administration.</p>
+            <p>If Smart Shopper becomes a larger commercial application, it could move to PostgreSQL and use a multi-tenant data model. In that design, multiple users or organizations could share the database while their records remain separated through user or tenant identifiers and appropriate access controls.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Delivery Platform</h2>
+            <p>Smart Shopper will be developed as a responsive web application. Users will access the application through a modern web browser on a desktop, laptop, tablet, or mobile phone.</p>
+            <p>HTML, CSS, JavaScript, and Bootstrap will be used to build the interface. This approach avoids requiring users to install a separate mobile or desktop application.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Server Platform</h2>
+            <p>The backend will use Node.js with the Express framework. Node.js provides the JavaScript runtime for server-side code, while Express provides routing and HTTP request handling.</p>
+            <p>The server will run inside a Docker container using a lightweight Linux-based Node.js image. This makes the environment consistent across team members' computers and the professor's machine.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Open-Source Products</h2>
+            <ul>
+                <li><strong>Bootstrap:</strong> Responsive frontend styling and layout components.</li>
+                <li><strong>Node.js:</strong> JavaScript runtime for the backend.</li>
+                <li><strong>Express:</strong> Backend web framework.</li>
+                <li><strong>SQLite:</strong> Relational database engine.</li>
+                <li><strong>Jest:</strong> Unit testing framework.</li>
+                <li><strong>Docker:</strong> Containerization platform.</li>
+            </ul>
+            <p class="mb-0">These products reduce the amount of infrastructure the team needs to create from scratch. Their licenses and versions will be reviewed before any production release.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Development and Testing Tools</h2>
+            <p>The team will use Visual Studio Code to write and edit application code. Git and GitHub will manage source code, team branches, commits, and pull requests.</p>
+            <p>Docker will be used to build and run the application container. A separate Docker container will execute Jest unit tests. This allows the team to demonstrate both the working application and automated testing without requiring the professor to install Node.js or Jest directly on the host computer.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <h2>Technology Decisions for Future Growth</h2>
+            <p>The selected technologies are appropriate for the course prototype because they are widely used, well documented, and relatively simple to set up. The modular backend and separate data access layer will make it possible to replace SQLite with PostgreSQL if the application grows.</p>
+            <p class="mb-0">The Dockerized application can also be deployed to a larger server environment. Multiple application instances could be added behind a load balancer when demand increases, provided that the application uses shared production storage and does not rely on local container files for persistent data.</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="btn btn-secondary mt-4">Back to Architecture Documents</a>
+</main>
+</body>
+</html>
