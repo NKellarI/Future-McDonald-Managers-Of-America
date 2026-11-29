@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shopper - Distribution Architecture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Architecture Documents</a>
+        <a class="btn btn-outline-light btn-sm" href="../index.html">Main Website</a>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <h1 class="text-center">Smart Shopper Distribution Architecture</h1>
+    <p class="text-center text-muted">How the system is distributed and how its parts communicate.</p>
+
+    <div class="card shadow-sm my-4">
+        <div class="card-body">
+            <h2 class="text-center">Distribution Diagram</h2>
+            <div class="mermaid text-center">
+flowchart TD
+    U["User: Desktop or Mobile Browser"]
+    WEB["Presentation: HTML, CSS, JavaScript"]
+    DOCKER["Docker Application Container"]
+    API["Node.js and Express Web Server"]
+    LOGIC["Smart Shopper Business Modules"]
+    DATA["Data Access Layer"]
+    DB[("SQLite Database Volume")]
+
+    U <-->|"HTTPS / HTTP"| WEB
+    WEB <-->|"REST API / JSON"| API
+    API <--> LOGIC
+    LOGIC <--> DATA
+    DATA <--> DB
+            </div>
+        </div>
+    </div>
+
+    <section class="card shadow-sm">
+        <div class="card-body">
+            <h2>Distribution Description</h2>
+
+            <h5>Client Device</h5>
+            <p>Users access Smart Shopper through a web browser on a desktop, laptop, tablet, or mobile device. The browser displays the application interface and sends requests to the server.</p>
+
+            <h5>Web Application Server</h5>
+            <p>The Node.js and Express server runs inside a Docker container. It receives HTTP requests, validates them, calls the appropriate application module, and returns responses to the browser.</p>
+
+            <h5>Business Logic</h5>
+            <p>The business logic handles shopping list operations, product information, price comparisons, and grocery total calculations.</p>
+
+            <h5>Database</h5>
+            <p>The SQLite database stores product, store, price, and shopping list information. A persistent Docker volume will be used so database files are not lost when the application container is replaced.</p>
+
+            <h5>Communication</h5>
+            <p>The browser communicates with the backend through REST API requests. JSON is used to exchange information. The backend accesses the database through the data access layer rather than allowing the browser to connect directly to the database.</p>
+        </div>
+    </section>
+
+    <section class="card shadow-sm mt-4">
+        <div class="card-body">
+            <h2>Deployment and Scalability Considerations</h2>
+            <p>The prototype will run as a Dockerized web application. In a larger deployment, a reverse proxy or load balancer could distribute incoming requests among multiple application instances.</p>
+            <p>For a horizontally scaled production system, the database should be moved to a shared database service such as PostgreSQL rather than using a separate SQLite file in each application container. This would allow application instances to access the same consistent data store.</p>
+            <p class="mb-0">The initial SQLite deployment is intended for the course prototype and a small single-instance deployment, not high-concurrency multi-instance production use.</p>
+        </div>
+    </section>
+
+    <a href="index.html" class="btn btn-secondary mt-4">Back to Architecture Documents</a>
+</main>
+
+<script>
+    mermaid.initialize({ startOnLoad: true, theme: "default" });
+</script>
+</body>
+</html>
