@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shopper - Layered Architecture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background: #f8f9fa; }
+        .layer { padding: 22px; border-radius: 10px; margin: 12px auto; max-width: 750px; text-align: center; }
+        .layer h3 { margin-bottom: 8px; }
+        .arrow { text-align: center; font-size: 28px; color: #0d6efd; }
+        .presentation { background: #dcecff; }
+        .business { background: #dff2e4; }
+        .dataaccess { background: #fff0ce; }
+        .database { background: #eadff7; }
+    </style>
+</head>
+<body>
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Architecture Documents</a>
+        <a class="btn btn-outline-light btn-sm" href="../index.html">Main Website</a>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <h1 class="text-center">Smart Shopper Layered Architecture</h1>
+    <p class="text-center text-muted">A layered model separating the user interface, business logic, data access, and storage.</p>
+
+    <div class="my-5">
+        <div class="layer presentation">
+            <h3>Presentation Layer</h3>
+            <p>HTML, CSS, Bootstrap, and JavaScript</p>
+            <p class="mb-0">Displays grocery lists, store prices, comparison results, and estimated totals.</p>
+        </div>
+
+        <div class="arrow">↕</div>
+
+        <div class="layer business">
+            <h3>Application / Business Logic Layer</h3>
+            <p>Shopping List Module | Price Comparison Module | Product Management Module</p>
+            <p class="mb-0">Processes user requests, calculates grocery totals, compares prices, and applies application rules.</p>
+        </div>
+
+        <div class="arrow">↕</div>
+
+        <div class="layer dataaccess">
+            <h3>Data Access Layer</h3>
+            <p>Database queries | Repository functions | Data validation</p>
+            <p class="mb-0">Provides a consistent way for business modules to read and update stored information.</p>
+        </div>
+
+        <div class="arrow">↕</div>
+
+        <div class="layer database">
+            <h3>Database Layer</h3>
+            <p>SQLite</p>
+            <p class="mb-0">Stores product information, store information, prices, and shopping lists.</p>
+        </div>
+    </div>
+
+    <section class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Layer Responsibilities</h2>
+            <h5>Presentation Layer</h5>
+            <p>This layer is responsible for the parts of Smart Shopper that users see and interact with. Users can create shopping lists, enter quantities, and view price comparisons. It sends requests to the application through HTTP and receives results in JSON format.</p>
+
+            <h5>Application / Business Logic Layer</h5>
+            <p>This layer contains the main functionality of Smart Shopper. It manages shopping lists, compares product prices across stores, calculates totals, and identifies lower-cost options. It does not directly display pages or manage database storage details.</p>
+
+            <h5>Data Access Layer</h5>
+            <p>This layer handles communication between the application logic and SQLite. It contains reusable database operations and helps prevent database queries from being duplicated throughout the application.</p>
+
+            <h5>Database Layer</h5>
+            <p>The database stores the information needed by the application, including products, stores, prices, and saved shopping lists. The prototype will use SQLite because it is lightweight and does not require a separate database server.</p>
+        </div>
+    </section>
+
+    <section class="card shadow-sm">
+        <div class="card-body">
+            <h2>Why Use a Layered Architecture?</h2>
+            <p>A layered architecture separates responsibilities so that changes to one part of the system have less impact on other parts. For example, the team could redesign the user interface without rewriting the price calculation functions. The database access code could also be changed later if Smart Shopper moves from SQLite to PostgreSQL.</p>
+            <p class="mb-0">Each layer communicates through defined interfaces. This improves maintainability, testing, reuse, and separation of concerns.</p>
+        </div>
+    </section>
+
+    <div class="mt-4">
+        <a href="index.html" class="btn btn-secondary">Back to Architecture Documents</a>
+    </div>
+</main>
+</body>
+</html>
