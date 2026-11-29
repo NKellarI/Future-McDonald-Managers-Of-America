@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shopper - Component Interactions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body class="bg-light">
+
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Architecture Documents</a>
+        <a class="btn btn-outline-light btn-sm" href="../index.html">Main Website</a>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <h1 class="text-center">Smart Shopper Component Interactions</h1>
+    <p class="text-center text-muted">Monolithic architecture with separate internal application modules.</p>
+
+    <div class="card shadow-sm my-4">
+        <div class="card-body">
+            <h2 class="text-center">Component Interaction Diagram</h2>
+            <div class="mermaid text-center">
+flowchart TD
+    USER["User"]
+    UI["Web Interface"]
+    API["Express REST API"]
+
+    subgraph MONO["Smart Shopper Monolithic Application"]
+        LIST["Shopping List Module"]
+        COMPARE["Price Comparison Module"]
+        PRODUCT["Product Management Module"]
+        CALC["Price Calculation Functions"]
+        VALIDATE["Input Validation and Error Handling"]
+    end
+
+    REPOSITORY["Data Access / Repository Layer"]
+    DB[("SQLite Database")]
+
+    USER <-->|"Views and enters information"| UI
+    UI <-->|"HTTP requests and JSON responses"| API
+    API --> VALIDATE
+    VALIDATE --> LIST
+    VALIDATE --> COMPARE
+    VALIDATE --> PRODUCT
+    LIST --> REPOSITORY
+    COMPARE --> CALC
+    CALC --> REPOSITORY
+    PRODUCT --> REPOSITORY
+    REPOSITORY <-->|"Database queries"| DB
+            </div>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Component Descriptions</h2>
+
+            <h5>1. Web Interface</h5>
+            <p>The web interface allows users to interact with Smart Shopper. Users can enter grocery items, specify quantities, and view price comparisons and estimated store totals.</p>
+
+            <h5>2. Express REST API</h5>
+            <p>The API receives requests from the web interface and directs them to the correct application module. It returns results using JSON responses.</p>
+
+            <h5>3. Shopping List Module</h5>
+            <p>This module creates and manages grocery lists. It supports adding products, changing quantities, removing items, and retrieving saved lists.</p>
+
+            <h5>4. Price Comparison Module</h5>
+            <p>This module compares product prices between stores. It uses the price calculation functions to determine estimated grocery totals and identify lower-cost shopping options.</p>
+
+            <h5>5. Product Management Module</h5>
+            <p>This module retrieves and manages product information, store information, and product prices.</p>
+
+            <h5>6. Price Calculation Functions</h5>
+            <p>These reusable functions calculate item costs, account for quantities, add shopping list totals, and compare store totals.</p>
+
+            <h5>7. Input Validation and Error Handling</h5>
+            <p>This component checks incoming information, including product identifiers and quantities. It also helps return consistent error responses when requests contain invalid information or an operation fails.</p>
+
+            <h5>8. Data Access / Repository Layer</h5>
+            <p>This layer performs database operations for the application modules. It keeps SQL queries separate from the main business logic.</p>
+
+            <h5>9. SQLite Database</h5>
+            <p>The database stores the product catalog, store information, prices, and shopping list information.</p>
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4">
+        <div class="card-body">
+            <h2>Example Interaction: Comparing Grocery Prices</h2>
+            <ol>
+                <li>The user creates a shopping list through the web interface.</li>
+                <li>The web interface sends a request to the Express REST API.</li>
+                <li>The API validates the request and directs it to the Shopping List Module.</li>
+                <li>The Shopping List Module uses the repository layer to retrieve the required product information.</li>
+                <li>The user requests a price comparison.</li>
+                <li>The Price Comparison Module retrieves store prices and calls the Price Calculation Functions.</li>
+                <li>The calculation functions determine the total cost at each store.</li>
+                <li>The API returns the comparison results to the web interface.</li>
+                <li>The user sees the estimated totals and the lowest-cost option.</li>
+            </ol>
+        </div>
+    </div>
+
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <h2>Why a Monolithic Architecture?</h2>
+            <p>Smart Shopper will use a monolithic architecture for the initial implementation. All backend modules will run within one application rather than being deployed as separate microservices.</p>
+            <p>This approach is appropriate for the team's project because it reduces deployment complexity and makes development and testing easier. The modules will still have separate responsibilities and communicate through defined interfaces.</p>
+            <p class="mb-0">If the application grows significantly, individual modules could eventually be separated into services. For the current project, a modular monolith provides a simpler and more practical solution.</p>
+        </div>
+    </div>
+
+    <a href="index.html" class="btn btn-secondary mt-4">Back to Architecture Documents</a>
+</main>
+
+<script>
+    mermaid.initialize({ startOnLoad: true, theme: "default" });
+</script>
+</body>
+</html>
