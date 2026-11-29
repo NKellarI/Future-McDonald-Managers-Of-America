@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Shopper - Design Principles</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<nav class="navbar navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">Architecture Documents</a>
+        <a class="btn btn-outline-light btn-sm" href="../index.html">Main Website</a>
+    </div>
+</nav>
+
+<main class="container my-5">
+    <h1 class="text-center">Smart Shopper Design Principles</h1>
+    <p class="text-center text-muted">Principles guiding the organization, implementation, and maintenance of the system.</p>
+
+    <div class="card shadow-sm mt-4">
+        <div class="card-body">
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped align-middle">
+                    <thead class="table-primary">
+                        <tr>
+                            <th>Design Principle</th>
+                            <th>Application in Smart Shopper</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Separation of Concerns</strong></td>
+                            <td>The user interface, business logic, database access, and storage will have separate responsibilities.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Modularity</strong></td>
+                            <td>The application will be organized into shopping list, price comparison, and product management modules.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Interface Stability</strong></td>
+                            <td>The frontend and backend will communicate through consistent REST API endpoints and JSON data structures.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Avoid Duplicate Functionality</strong></td>
+                            <td>Shared functions will handle repeated tasks such as calculating totals, validating quantities, and comparing prices.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Reusability</strong></td>
+                            <td>Common functions and interface components will be reused instead of creating separate versions of the same functionality.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Security</strong></td>
+                            <td>The backend will validate inputs, use parameterized database queries, and avoid exposing database credentials or internal errors.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Maintainability</strong></td>
+                            <td>Code will be organized into understandable files and modules, with comments and unit tests for important functions.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Scalability</strong></td>
+                            <td>The application will be containerized with Docker. The application layer will be designed to support additional instances in a future deployment.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cross-Cutting Concerns</strong></td>
+                            <td>Logging, error handling, input validation, and security checks will be handled consistently across application modules.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Technology Independence</strong></td>
+                            <td>Database operations will be isolated in the data access layer so the storage technology can be replaced with limited changes to business logic.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <section class="card shadow-sm mt-4">
+        <div class="card-body">
+            <h2>Design Rationale</h2>
+            <p>These principles are intended to make Smart Shopper easier to develop, test, and maintain. Separating the system into modules prevents one component from becoming responsible for every task. Stable interfaces allow components to communicate without depending on each other's internal implementation.</p>
+            <p>Security and validation will be applied consistently because shopping lists and product information are received from user input. Reusable functions will reduce duplicated calculations and help prevent inconsistent results.</p>
+            <p class="mb-0">The design also considers future growth. Docker provides a consistent deployment environment, while the separation of application logic and database access makes future technology changes easier.</p>
+        </div>
+    </section>
+
+    <a href="index.html" class="btn btn-secondary mt-4">Back to Architecture Documents</a>
+</main>
+</body>
+</html>
