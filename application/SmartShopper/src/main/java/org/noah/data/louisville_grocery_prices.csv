@@ -1,0 +1,1591 @@
+store_id,store_name,store_address,city,state,country,product_id,item_name,brand,category,package_size,price,currency,data_type
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P001-03,Whole Milk,Kroger,Dairy,1 gal,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P002-03,2% Milk,Kroger,Dairy,1 gal,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P003-03,Large Eggs,Kroger,Dairy,12 ct,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P004-03,Cheddar Cheese,Kroger,Dairy,8 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P005-03,Greek Yogurt,Kroger,Dairy,5.3 oz,0.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,4.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P006-03,Butter,Kroger,Dairy,16 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P007-03,Bananas,Kroger,Produce,1 lb,0.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,4.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P008-03,Gala Apples,Kroger,Produce,3 lb,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P009-03,Baby Spinach,Kroger,Produce,5 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P010-03,Baby Carrots,Kroger,Produce,1 lb,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,4.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P011-03,Strawberries,Kroger,Produce,1 lb,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P012-03,Blueberries,Kroger,Produce,6 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P013-03,Chicken Breast,Kroger,Meat & Seafood,1 lb,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P014-03,Ground Beef 80/20,Kroger,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P015-03,Bacon,Kroger,Meat & Seafood,12 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P016-03,Turkey Breast Slices,Kroger,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P017-03,White Bread,Kroger,Bakery,20 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P018-03,Whole Wheat Bread,Kroger,Bakery,20 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P019-03,Plain Bagels,Kroger,Bakery,6 ct,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P020-03,Spaghetti,Kroger,Pantry,16 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P021-03,Pasta Sauce,Kroger,Pantry,24 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P022-03,Peanut Butter,Kroger,Pantry,16 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P023-03,White Rice,Kroger,Pantry,2 lb,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P024-03,All Purpose Flour,Kroger,Pantry,5 lb,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P025-03,Canned Black Beans,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P026-03,Canned Corn,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P027-03,Chicken Broth,Kroger,Pantry,32 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P028-03,Rolled Oats,Kroger,Breakfast,18 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,4.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P029-03,Honey Nut Cereal,Kroger,Breakfast,12 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P030-03,Pancake Mix,Kroger,Breakfast,32 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,4.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P031-03,Potato Chips,Kroger,Snacks,8 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P032-03,Tortilla Chips,Kroger,Snacks,10 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P033-03,Chocolate Chip Cookies,Kroger,Snacks,13 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P034-03,Pretzels,Kroger,Snacks,16 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P035-03,Vanilla Ice Cream,Kroger,Frozen,48 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,5.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,7.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P036-03,Frozen Pepperoni Pizza,Kroger,Frozen,20 oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P037-03,Frozen Broccoli,Kroger,Frozen,12 oz,1.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P038-03,Frozen Waffles,Kroger,Frozen,10 ct,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P039-03,Orange Juice,Kroger,Beverages,52 fl oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P040-03,Cola,Kroger,Beverages,2 L,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,5.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P041-03,Bottled Water,Kroger,Beverages,24 ct,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,6.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,7.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P042-03,Ground Coffee,Kroger,Beverages,12 oz,5.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,3.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P043-03,Ketchup,Kroger,Condiments,20 oz,2.49,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,4.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P044-03,Mayonnaise,Kroger,Condiments,30 oz,3.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0101,Kroger,2200 Brownsboro Road,Louisville,KY,USA,P045-03,Yellow Mustard,Kroger,Condiments,14 oz,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P001-03,Whole Milk,Kroger,Dairy,1 gal,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P002-03,2% Milk,Kroger,Dairy,1 gal,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P003-03,Large Eggs,Kroger,Dairy,12 ct,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P004-03,Cheddar Cheese,Kroger,Dairy,8 oz,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P005-03,Greek Yogurt,Kroger,Dairy,5.3 oz,0.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P006-03,Butter,Kroger,Dairy,16 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P007-03,Bananas,Kroger,Produce,1 lb,0.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P008-03,Gala Apples,Kroger,Produce,3 lb,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P009-03,Baby Spinach,Kroger,Produce,5 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P010-03,Baby Carrots,Kroger,Produce,1 lb,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P011-03,Strawberries,Kroger,Produce,1 lb,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P012-03,Blueberries,Kroger,Produce,6 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P013-03,Chicken Breast,Kroger,Meat & Seafood,1 lb,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P014-03,Ground Beef 80/20,Kroger,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P015-03,Bacon,Kroger,Meat & Seafood,12 oz,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P016-03,Turkey Breast Slices,Kroger,Meat & Seafood,8 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P017-03,White Bread,Kroger,Bakery,20 oz,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P018-03,Whole Wheat Bread,Kroger,Bakery,20 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P019-03,Plain Bagels,Kroger,Bakery,6 ct,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P020-03,Spaghetti,Kroger,Pantry,16 oz,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P021-03,Pasta Sauce,Kroger,Pantry,24 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P022-03,Peanut Butter,Kroger,Pantry,16 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P023-03,White Rice,Kroger,Pantry,2 lb,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P024-03,All Purpose Flour,Kroger,Pantry,5 lb,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,0.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P025-03,Canned Black Beans,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,0.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P026-03,Canned Corn,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P027-03,Chicken Broth,Kroger,Pantry,32 oz,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P028-03,Rolled Oats,Kroger,Breakfast,18 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P029-03,Honey Nut Cereal,Kroger,Breakfast,12 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P030-03,Pancake Mix,Kroger,Breakfast,32 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P031-03,Potato Chips,Kroger,Snacks,8 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P032-03,Tortilla Chips,Kroger,Snacks,10 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P033-03,Chocolate Chip Cookies,Kroger,Snacks,13 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P034-03,Pretzels,Kroger,Snacks,16 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P035-03,Vanilla Ice Cream,Kroger,Frozen,48 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,6.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,7.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P036-03,Frozen Pepperoni Pizza,Kroger,Frozen,20 oz,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P037-03,Frozen Broccoli,Kroger,Frozen,12 oz,1.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P038-03,Frozen Waffles,Kroger,Frozen,10 ct,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P039-03,Orange Juice,Kroger,Beverages,52 fl oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P040-03,Cola,Kroger,Beverages,2 L,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P041-03,Bottled Water,Kroger,Beverages,24 ct,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,7.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,8.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P042-03,Ground Coffee,Kroger,Beverages,12 oz,5.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,3.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P043-03,Ketchup,Kroger,Condiments,20 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P044-03,Mayonnaise,Kroger,Condiments,30 oz,3.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,2.49,USD,synthetic
+S0102,Kroger,3165 S 2nd Street,Louisville,KY,USA,P045-03,Yellow Mustard,Kroger,Condiments,14 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P001-03,Whole Milk,Kroger,Dairy,1 gal,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P002-03,2% Milk,Kroger,Dairy,1 gal,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P003-03,Large Eggs,Kroger,Dairy,12 ct,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P004-03,Cheddar Cheese,Kroger,Dairy,8 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P005-03,Greek Yogurt,Kroger,Dairy,5.3 oz,0.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P006-03,Butter,Kroger,Dairy,16 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P007-03,Bananas,Kroger,Produce,1 lb,0.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P008-03,Gala Apples,Kroger,Produce,3 lb,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P009-03,Baby Spinach,Kroger,Produce,5 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P010-03,Baby Carrots,Kroger,Produce,1 lb,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P011-03,Strawberries,Kroger,Produce,1 lb,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P012-03,Blueberries,Kroger,Produce,6 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P013-03,Chicken Breast,Kroger,Meat & Seafood,1 lb,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P014-03,Ground Beef 80/20,Kroger,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P015-03,Bacon,Kroger,Meat & Seafood,12 oz,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,5.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P016-03,Turkey Breast Slices,Kroger,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P017-03,White Bread,Kroger,Bakery,20 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P018-03,Whole Wheat Bread,Kroger,Bakery,20 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P019-03,Plain Bagels,Kroger,Bakery,6 ct,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P020-03,Spaghetti,Kroger,Pantry,16 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P021-03,Pasta Sauce,Kroger,Pantry,24 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P022-03,Peanut Butter,Kroger,Pantry,16 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P023-03,White Rice,Kroger,Pantry,2 lb,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P024-03,All Purpose Flour,Kroger,Pantry,5 lb,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P025-03,Canned Black Beans,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P026-03,Canned Corn,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P027-03,Chicken Broth,Kroger,Pantry,32 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P028-03,Rolled Oats,Kroger,Breakfast,18 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P029-03,Honey Nut Cereal,Kroger,Breakfast,12 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P030-03,Pancake Mix,Kroger,Breakfast,32 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P031-03,Potato Chips,Kroger,Snacks,8 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P032-03,Tortilla Chips,Kroger,Snacks,10 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P033-03,Chocolate Chip Cookies,Kroger,Snacks,13 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P034-03,Pretzels,Kroger,Snacks,16 oz,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P035-03,Vanilla Ice Cream,Kroger,Frozen,48 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,6.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,7.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P036-03,Frozen Pepperoni Pizza,Kroger,Frozen,20 oz,5.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P037-03,Frozen Broccoli,Kroger,Frozen,12 oz,1.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P038-03,Frozen Waffles,Kroger,Frozen,10 ct,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,5.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P039-03,Orange Juice,Kroger,Beverages,52 fl oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P040-03,Cola,Kroger,Beverages,2 L,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P041-03,Bottled Water,Kroger,Beverages,24 ct,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,7.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,8.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P042-03,Ground Coffee,Kroger,Beverages,12 oz,5.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,3.49,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P043-03,Ketchup,Kroger,Condiments,20 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P044-03,Mayonnaise,Kroger,Condiments,30 oz,3.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0103,Kroger,5533 New Cut Road,Louisville,KY,USA,P045-03,Yellow Mustard,Kroger,Condiments,14 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,4.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P001-03,Whole Milk,Kroger,Dairy,1 gal,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P002-03,2% Milk,Kroger,Dairy,1 gal,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P003-03,Large Eggs,Kroger,Dairy,12 ct,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P004-03,Cheddar Cheese,Kroger,Dairy,8 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P005-03,Greek Yogurt,Kroger,Dairy,5.3 oz,0.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,4.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P006-03,Butter,Kroger,Dairy,16 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P007-03,Bananas,Kroger,Produce,1 lb,0.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P008-03,Gala Apples,Kroger,Produce,3 lb,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P009-03,Baby Spinach,Kroger,Produce,5 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P010-03,Baby Carrots,Kroger,Produce,1 lb,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,4.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P011-03,Strawberries,Kroger,Produce,1 lb,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P012-03,Blueberries,Kroger,Produce,6 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P013-03,Chicken Breast,Kroger,Meat & Seafood,1 lb,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P014-03,Ground Beef 80/20,Kroger,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P015-03,Bacon,Kroger,Meat & Seafood,12 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,5.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P016-03,Turkey Breast Slices,Kroger,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P017-03,White Bread,Kroger,Bakery,20 oz,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P018-03,Whole Wheat Bread,Kroger,Bakery,20 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P019-03,Plain Bagels,Kroger,Bakery,6 ct,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P020-03,Spaghetti,Kroger,Pantry,16 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P021-03,Pasta Sauce,Kroger,Pantry,24 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P022-03,Peanut Butter,Kroger,Pantry,16 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P023-03,White Rice,Kroger,Pantry,2 lb,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P024-03,All Purpose Flour,Kroger,Pantry,5 lb,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P025-03,Canned Black Beans,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P026-03,Canned Corn,Kroger,Pantry,15 oz,0.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P027-03,Chicken Broth,Kroger,Pantry,32 oz,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P028-03,Rolled Oats,Kroger,Breakfast,18 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P029-03,Honey Nut Cereal,Kroger,Breakfast,12 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P030-03,Pancake Mix,Kroger,Breakfast,32 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,4.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P031-03,Potato Chips,Kroger,Snacks,8 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P032-03,Tortilla Chips,Kroger,Snacks,10 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P033-03,Chocolate Chip Cookies,Kroger,Snacks,13 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P034-03,Pretzels,Kroger,Snacks,16 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P035-03,Vanilla Ice Cream,Kroger,Frozen,48 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,6.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,7.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P036-03,Frozen Pepperoni Pizza,Kroger,Frozen,20 oz,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P037-03,Frozen Broccoli,Kroger,Frozen,12 oz,1.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P038-03,Frozen Waffles,Kroger,Frozen,10 ct,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P039-03,Orange Juice,Kroger,Beverages,52 fl oz,3.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P040-03,Cola,Kroger,Beverages,2 L,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,5.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P041-03,Bottled Water,Kroger,Beverages,24 ct,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,7.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,7.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P042-03,Ground Coffee,Kroger,Beverages,12 oz,5.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,2.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P043-03,Ketchup,Kroger,Condiments,20 oz,2.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.49,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P044-03,Mayonnaise,Kroger,Condiments,30 oz,3.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0104,Kroger,9501 Westport Road,Louisville,KY,USA,P045-03,Yellow Mustard,Kroger,Condiments,14 oz,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P001-04,Whole Milk,ALDI (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P002-04,2% Milk,ALDI (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P003-04,Large Eggs,ALDI (simulated store brand),Dairy,12 ct,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P004-04,Cheddar Cheese,ALDI (simulated store brand),Dairy,8 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,0.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P005-04,Greek Yogurt,ALDI (simulated store brand),Dairy,5.3 oz,0.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,3.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P006-04,Butter,ALDI (simulated store brand),Dairy,16 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P007-04,Bananas,ALDI (simulated store brand),Produce,1 lb,0.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,3.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P008-04,Gala Apples,ALDI (simulated store brand),Produce,3 lb,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P009-04,Baby Spinach,ALDI (simulated store brand),Produce,5 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P010-04,Baby Carrots,ALDI (simulated store brand),Produce,1 lb,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P011-04,Strawberries,ALDI (simulated store brand),Produce,1 lb,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P012-04,Blueberries,ALDI (simulated store brand),Produce,6 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P013-04,Chicken Breast,ALDI (simulated store brand),Meat & Seafood,1 lb,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P014-04,Ground Beef 80/20,ALDI (simulated store brand),Meat & Seafood,1 lb,3.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,4.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P015-04,Bacon,ALDI (simulated store brand),Meat & Seafood,12 oz,3.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P016-04,Turkey Breast Slices,ALDI (simulated store brand),Meat & Seafood,8 oz,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P017-04,White Bread,ALDI (simulated store brand),Bakery,20 oz,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P018-04,Whole Wheat Bread,ALDI (simulated store brand),Bakery,20 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P019-04,Plain Bagels,ALDI (simulated store brand),Bakery,6 ct,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P020-04,Spaghetti,ALDI (simulated store brand),Pantry,16 oz,0.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P021-04,Pasta Sauce,ALDI (simulated store brand),Pantry,24 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P022-04,Peanut Butter,ALDI (simulated store brand),Pantry,16 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P023-04,White Rice,ALDI (simulated store brand),Pantry,2 lb,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P024-04,All Purpose Flour,ALDI (simulated store brand),Pantry,5 lb,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P025-04,Canned Black Beans,ALDI (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,0.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P026-04,Canned Corn,ALDI (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P027-04,Chicken Broth,ALDI (simulated store brand),Pantry,32 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P028-04,Rolled Oats,ALDI (simulated store brand),Breakfast,18 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P029-04,Honey Nut Cereal,ALDI (simulated store brand),Breakfast,12 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P030-04,Pancake Mix,ALDI (simulated store brand),Breakfast,32 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P031-04,Potato Chips,ALDI (simulated store brand),Snacks,8 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P032-04,Tortilla Chips,ALDI (simulated store brand),Snacks,10 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,3.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P033-04,Chocolate Chip Cookies,ALDI (simulated store brand),Snacks,13 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P034-04,Pretzels,ALDI (simulated store brand),Snacks,16 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P035-04,Vanilla Ice Cream,ALDI (simulated store brand),Frozen,48 oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P036-04,Frozen Pepperoni Pizza,ALDI (simulated store brand),Frozen,20 oz,4.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P037-04,Frozen Broccoli,ALDI (simulated store brand),Frozen,12 oz,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P038-04,Frozen Waffles,ALDI (simulated store brand),Frozen,10 ct,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,3.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P039-04,Orange Juice,ALDI (simulated store brand),Beverages,52 fl oz,2.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P040-04,Cola,ALDI (simulated store brand),Beverages,2 L,1.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,4.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P041-04,Bottled Water,ALDI (simulated store brand),Beverages,24 ct,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,7.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P042-04,Ground Coffee,ALDI (simulated store brand),Beverages,12 oz,5.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P043-04,Ketchup,ALDI (simulated store brand),Condiments,20 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P044-04,Mayonnaise,ALDI (simulated store brand),Condiments,30 oz,3.49,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0201,ALDI,4301 Bardstown Road,Louisville,KY,USA,P045-04,Yellow Mustard,ALDI (simulated store brand),Condiments,14 oz,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P001-04,Whole Milk,ALDI (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P002-04,2% Milk,ALDI (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P003-04,Large Eggs,ALDI (simulated store brand),Dairy,12 ct,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P004-04,Cheddar Cheese,ALDI (simulated store brand),Dairy,8 oz,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,0.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P005-04,Greek Yogurt,ALDI (simulated store brand),Dairy,5.3 oz,0.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P006-04,Butter,ALDI (simulated store brand),Dairy,16 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P007-04,Bananas,ALDI (simulated store brand),Produce,1 lb,0.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P008-04,Gala Apples,ALDI (simulated store brand),Produce,3 lb,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P009-04,Baby Spinach,ALDI (simulated store brand),Produce,5 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P010-04,Baby Carrots,ALDI (simulated store brand),Produce,1 lb,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P011-04,Strawberries,ALDI (simulated store brand),Produce,1 lb,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P012-04,Blueberries,ALDI (simulated store brand),Produce,6 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P013-04,Chicken Breast,ALDI (simulated store brand),Meat & Seafood,1 lb,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P014-04,Ground Beef 80/20,ALDI (simulated store brand),Meat & Seafood,1 lb,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,4.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P015-04,Bacon,ALDI (simulated store brand),Meat & Seafood,12 oz,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P016-04,Turkey Breast Slices,ALDI (simulated store brand),Meat & Seafood,8 oz,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P017-04,White Bread,ALDI (simulated store brand),Bakery,20 oz,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P018-04,Whole Wheat Bread,ALDI (simulated store brand),Bakery,20 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P019-04,Plain Bagels,ALDI (simulated store brand),Bakery,6 ct,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P020-04,Spaghetti,ALDI (simulated store brand),Pantry,16 oz,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P021-04,Pasta Sauce,ALDI (simulated store brand),Pantry,24 oz,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P022-04,Peanut Butter,ALDI (simulated store brand),Pantry,16 oz,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P023-04,White Rice,ALDI (simulated store brand),Pantry,2 lb,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P024-04,All Purpose Flour,ALDI (simulated store brand),Pantry,5 lb,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,0.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P025-04,Canned Black Beans,ALDI (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P026-04,Canned Corn,ALDI (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P027-04,Chicken Broth,ALDI (simulated store brand),Pantry,32 oz,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P028-04,Rolled Oats,ALDI (simulated store brand),Breakfast,18 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P029-04,Honey Nut Cereal,ALDI (simulated store brand),Breakfast,12 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P030-04,Pancake Mix,ALDI (simulated store brand),Breakfast,32 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P031-04,Potato Chips,ALDI (simulated store brand),Snacks,8 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P032-04,Tortilla Chips,ALDI (simulated store brand),Snacks,10 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P033-04,Chocolate Chip Cookies,ALDI (simulated store brand),Snacks,13 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P034-04,Pretzels,ALDI (simulated store brand),Snacks,16 oz,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P035-04,Vanilla Ice Cream,ALDI (simulated store brand),Frozen,48 oz,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P036-04,Frozen Pepperoni Pizza,ALDI (simulated store brand),Frozen,20 oz,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P037-04,Frozen Broccoli,ALDI (simulated store brand),Frozen,12 oz,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P038-04,Frozen Waffles,ALDI (simulated store brand),Frozen,10 ct,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P039-04,Orange Juice,ALDI (simulated store brand),Beverages,52 fl oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P040-04,Cola,ALDI (simulated store brand),Beverages,2 L,1.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,4.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P041-04,Bottled Water,ALDI (simulated store brand),Beverages,24 ct,3.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,7.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P042-04,Ground Coffee,ALDI (simulated store brand),Beverages,12 oz,4.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,2.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P043-04,Ketchup,ALDI (simulated store brand),Condiments,20 oz,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P044-04,Mayonnaise,ALDI (simulated store brand),Condiments,30 oz,3.49,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0202,ALDI,3442 Preston Highway,Louisville,KY,USA,P045-04,Yellow Mustard,ALDI (simulated store brand),Condiments,14 oz,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P001-04,Whole Milk,ALDI (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P002-04,2% Milk,ALDI (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P003-04,Large Eggs,ALDI (simulated store brand),Dairy,12 ct,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P004-04,Cheddar Cheese,ALDI (simulated store brand),Dairy,8 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P005-04,Greek Yogurt,ALDI (simulated store brand),Dairy,5.3 oz,0.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P006-04,Butter,ALDI (simulated store brand),Dairy,16 oz,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P007-04,Bananas,ALDI (simulated store brand),Produce,1 lb,0.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P008-04,Gala Apples,ALDI (simulated store brand),Produce,3 lb,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P009-04,Baby Spinach,ALDI (simulated store brand),Produce,5 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P010-04,Baby Carrots,ALDI (simulated store brand),Produce,1 lb,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P011-04,Strawberries,ALDI (simulated store brand),Produce,1 lb,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P012-04,Blueberries,ALDI (simulated store brand),Produce,6 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P013-04,Chicken Breast,ALDI (simulated store brand),Meat & Seafood,1 lb,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P014-04,Ground Beef 80/20,ALDI (simulated store brand),Meat & Seafood,1 lb,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,4.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,4.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P015-04,Bacon,ALDI (simulated store brand),Meat & Seafood,12 oz,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P016-04,Turkey Breast Slices,ALDI (simulated store brand),Meat & Seafood,8 oz,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P017-04,White Bread,ALDI (simulated store brand),Bakery,20 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P018-04,Whole Wheat Bread,ALDI (simulated store brand),Bakery,20 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P019-04,Plain Bagels,ALDI (simulated store brand),Bakery,6 ct,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P020-04,Spaghetti,ALDI (simulated store brand),Pantry,16 oz,0.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P021-04,Pasta Sauce,ALDI (simulated store brand),Pantry,24 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P022-04,Peanut Butter,ALDI (simulated store brand),Pantry,16 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P023-04,White Rice,ALDI (simulated store brand),Pantry,2 lb,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P024-04,All Purpose Flour,ALDI (simulated store brand),Pantry,5 lb,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,0.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P025-04,Canned Black Beans,ALDI (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,0.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P026-04,Canned Corn,ALDI (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P027-04,Chicken Broth,ALDI (simulated store brand),Pantry,32 oz,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P028-04,Rolled Oats,ALDI (simulated store brand),Breakfast,18 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P029-04,Honey Nut Cereal,ALDI (simulated store brand),Breakfast,12 oz,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P030-04,Pancake Mix,ALDI (simulated store brand),Breakfast,32 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P031-04,Potato Chips,ALDI (simulated store brand),Snacks,8 oz,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P032-04,Tortilla Chips,ALDI (simulated store brand),Snacks,10 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P033-04,Chocolate Chip Cookies,ALDI (simulated store brand),Snacks,13 oz,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P034-04,Pretzels,ALDI (simulated store brand),Snacks,16 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P035-04,Vanilla Ice Cream,ALDI (simulated store brand),Frozen,48 oz,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,5.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,5.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P036-04,Frozen Pepperoni Pizza,ALDI (simulated store brand),Frozen,20 oz,4.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P037-04,Frozen Broccoli,ALDI (simulated store brand),Frozen,12 oz,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P038-04,Frozen Waffles,ALDI (simulated store brand),Frozen,10 ct,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,3.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P039-04,Orange Juice,ALDI (simulated store brand),Beverages,52 fl oz,2.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P040-04,Cola,ALDI (simulated store brand),Beverages,2 L,1.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P041-04,Bottled Water,ALDI (simulated store brand),Beverages,24 ct,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P042-04,Ground Coffee,ALDI (simulated store brand),Beverages,12 oz,4.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P043-04,Ketchup,ALDI (simulated store brand),Condiments,20 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,4.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P044-04,Mayonnaise,ALDI (simulated store brand),Condiments,30 oz,3.49,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0203,ALDI,5109 Dixie Highway,Louisville,KY,USA,P045-04,Yellow Mustard,ALDI (simulated store brand),Condiments,14 oz,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P001-05,Whole Milk,Meijer,Dairy,1 gal,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P002-05,2% Milk,Meijer,Dairy,1 gal,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P003-05,Large Eggs,Meijer,Dairy,12 ct,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P004-05,Cheddar Cheese,Meijer,Dairy,8 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P005-05,Greek Yogurt,Meijer,Dairy,5.3 oz,0.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P006-05,Butter,Meijer,Dairy,16 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P007-05,Bananas,Meijer,Produce,1 lb,0.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,4.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P008-05,Gala Apples,Meijer,Produce,3 lb,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P009-05,Baby Spinach,Meijer,Produce,5 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P010-05,Baby Carrots,Meijer,Produce,1 lb,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P011-05,Strawberries,Meijer,Produce,1 lb,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P012-05,Blueberries,Meijer,Produce,6 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P013-05,Chicken Breast,Meijer,Meat & Seafood,1 lb,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P014-05,Ground Beef 80/20,Meijer,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P015-05,Bacon,Meijer,Meat & Seafood,12 oz,4.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,5.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P016-05,Turkey Breast Slices,Meijer,Meat & Seafood,8 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P017-05,White Bread,Meijer,Bakery,20 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P018-05,Whole Wheat Bread,Meijer,Bakery,20 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P019-05,Plain Bagels,Meijer,Bakery,6 ct,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P020-05,Spaghetti,Meijer,Pantry,16 oz,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P021-05,Pasta Sauce,Meijer,Pantry,24 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P022-05,Peanut Butter,Meijer,Pantry,16 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P023-05,White Rice,Meijer,Pantry,2 lb,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P024-05,All Purpose Flour,Meijer,Pantry,5 lb,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,0.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P025-05,Canned Black Beans,Meijer,Pantry,15 oz,0.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,0.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P026-05,Canned Corn,Meijer,Pantry,15 oz,0.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P027-05,Chicken Broth,Meijer,Pantry,32 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P028-05,Rolled Oats,Meijer,Breakfast,18 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P029-05,Honey Nut Cereal,Meijer,Breakfast,12 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P030-05,Pancake Mix,Meijer,Breakfast,32 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P031-05,Potato Chips,Meijer,Snacks,8 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P032-05,Tortilla Chips,Meijer,Snacks,10 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,4.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P033-05,Chocolate Chip Cookies,Meijer,Snacks,13 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P034-05,Pretzels,Meijer,Snacks,16 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P035-05,Vanilla Ice Cream,Meijer,Frozen,48 oz,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,5.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,6.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P036-05,Frozen Pepperoni Pizza,Meijer,Frozen,20 oz,4.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P037-05,Frozen Broccoli,Meijer,Frozen,12 oz,1.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P038-05,Frozen Waffles,Meijer,Frozen,10 ct,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P039-05,Orange Juice,Meijer,Beverages,52 fl oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P040-05,Cola,Meijer,Beverages,2 L,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,5.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P041-05,Bottled Water,Meijer,Beverages,24 ct,3.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,7.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,7.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P042-05,Ground Coffee,Meijer,Beverages,12 oz,5.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,2.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P043-05,Ketchup,Meijer,Condiments,20 oz,2.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.49,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P044-05,Mayonnaise,Meijer,Condiments,30 oz,3.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0301,Meijer,4500 S Hurstbourne Parkway,Louisville,KY,USA,P045-05,Yellow Mustard,Meijer,Condiments,14 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P001-05,Whole Milk,Meijer,Dairy,1 gal,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P002-05,2% Milk,Meijer,Dairy,1 gal,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P003-05,Large Eggs,Meijer,Dairy,12 ct,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P004-05,Cheddar Cheese,Meijer,Dairy,8 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P005-05,Greek Yogurt,Meijer,Dairy,5.3 oz,0.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P006-05,Butter,Meijer,Dairy,16 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P007-05,Bananas,Meijer,Produce,1 lb,0.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P008-05,Gala Apples,Meijer,Produce,3 lb,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P009-05,Baby Spinach,Meijer,Produce,5 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P010-05,Baby Carrots,Meijer,Produce,1 lb,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P011-05,Strawberries,Meijer,Produce,1 lb,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P012-05,Blueberries,Meijer,Produce,6 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P013-05,Chicken Breast,Meijer,Meat & Seafood,1 lb,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P014-05,Ground Beef 80/20,Meijer,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P015-05,Bacon,Meijer,Meat & Seafood,12 oz,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P016-05,Turkey Breast Slices,Meijer,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P017-05,White Bread,Meijer,Bakery,20 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P018-05,Whole Wheat Bread,Meijer,Bakery,20 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P019-05,Plain Bagels,Meijer,Bakery,6 ct,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P020-05,Spaghetti,Meijer,Pantry,16 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P021-05,Pasta Sauce,Meijer,Pantry,24 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P022-05,Peanut Butter,Meijer,Pantry,16 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P023-05,White Rice,Meijer,Pantry,2 lb,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P024-05,All Purpose Flour,Meijer,Pantry,5 lb,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,0.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P025-05,Canned Black Beans,Meijer,Pantry,15 oz,0.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P026-05,Canned Corn,Meijer,Pantry,15 oz,0.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P027-05,Chicken Broth,Meijer,Pantry,32 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P028-05,Rolled Oats,Meijer,Breakfast,18 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P029-05,Honey Nut Cereal,Meijer,Breakfast,12 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P030-05,Pancake Mix,Meijer,Breakfast,32 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P031-05,Potato Chips,Meijer,Snacks,8 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P032-05,Tortilla Chips,Meijer,Snacks,10 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P033-05,Chocolate Chip Cookies,Meijer,Snacks,13 oz,2.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P034-05,Pretzels,Meijer,Snacks,16 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P035-05,Vanilla Ice Cream,Meijer,Frozen,48 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,6.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,6.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P036-05,Frozen Pepperoni Pizza,Meijer,Frozen,20 oz,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P037-05,Frozen Broccoli,Meijer,Frozen,12 oz,1.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P038-05,Frozen Waffles,Meijer,Frozen,10 ct,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P039-05,Orange Juice,Meijer,Beverages,52 fl oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P040-05,Cola,Meijer,Beverages,2 L,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,5.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P041-05,Bottled Water,Meijer,Beverages,24 ct,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,6.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,8.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P042-05,Ground Coffee,Meijer,Beverages,12 oz,5.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P043-05,Ketchup,Meijer,Condiments,20 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,4.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P044-05,Mayonnaise,Meijer,Condiments,30 oz,3.49,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0302,Meijer,9905 Dixie Highway,Louisville,KY,USA,P045-05,Yellow Mustard,Meijer,Condiments,14 oz,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P001-05,Whole Milk,Meijer,Dairy,1 gal,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P002-05,2% Milk,Meijer,Dairy,1 gal,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P003-05,Large Eggs,Meijer,Dairy,12 ct,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P004-05,Cheddar Cheese,Meijer,Dairy,8 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P005-05,Greek Yogurt,Meijer,Dairy,5.3 oz,0.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P006-05,Butter,Meijer,Dairy,16 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P007-05,Bananas,Meijer,Produce,1 lb,0.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P008-05,Gala Apples,Meijer,Produce,3 lb,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P009-05,Baby Spinach,Meijer,Produce,5 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P010-05,Baby Carrots,Meijer,Produce,1 lb,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P011-05,Strawberries,Meijer,Produce,1 lb,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P012-05,Blueberries,Meijer,Produce,6 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P013-05,Chicken Breast,Meijer,Meat & Seafood,1 lb,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P014-05,Ground Beef 80/20,Meijer,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P015-05,Bacon,Meijer,Meat & Seafood,12 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P016-05,Turkey Breast Slices,Meijer,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P017-05,White Bread,Meijer,Bakery,20 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P018-05,Whole Wheat Bread,Meijer,Bakery,20 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P019-05,Plain Bagels,Meijer,Bakery,6 ct,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P020-05,Spaghetti,Meijer,Pantry,16 oz,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P021-05,Pasta Sauce,Meijer,Pantry,24 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P022-05,Peanut Butter,Meijer,Pantry,16 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P023-05,White Rice,Meijer,Pantry,2 lb,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P024-05,All Purpose Flour,Meijer,Pantry,5 lb,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,0.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,0.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P025-05,Canned Black Beans,Meijer,Pantry,15 oz,0.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,0.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P026-05,Canned Corn,Meijer,Pantry,15 oz,0.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P027-05,Chicken Broth,Meijer,Pantry,32 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P028-05,Rolled Oats,Meijer,Breakfast,18 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P029-05,Honey Nut Cereal,Meijer,Breakfast,12 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P030-05,Pancake Mix,Meijer,Breakfast,32 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P031-05,Potato Chips,Meijer,Snacks,8 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P032-05,Tortilla Chips,Meijer,Snacks,10 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P033-05,Chocolate Chip Cookies,Meijer,Snacks,13 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P034-05,Pretzels,Meijer,Snacks,16 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P035-05,Vanilla Ice Cream,Meijer,Frozen,48 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,6.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,7.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P036-05,Frozen Pepperoni Pizza,Meijer,Frozen,20 oz,4.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P037-05,Frozen Broccoli,Meijer,Frozen,12 oz,1.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P038-05,Frozen Waffles,Meijer,Frozen,10 ct,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P039-05,Orange Juice,Meijer,Beverages,52 fl oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P040-05,Cola,Meijer,Beverages,2 L,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,5.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P041-05,Bottled Water,Meijer,Beverages,24 ct,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,6.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,7.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P042-05,Ground Coffee,Meijer,Beverages,12 oz,5.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,3.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P043-05,Ketchup,Meijer,Condiments,20 oz,2.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.49,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P044-05,Mayonnaise,Meijer,Condiments,30 oz,3.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0303,Meijer,9500 Preston Highway,Louisville,KY,USA,P045-05,Yellow Mustard,Meijer,Condiments,14 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P001-06,Whole Milk,Good & Gather,Dairy,1 gal,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P002-06,2% Milk,Good & Gather,Dairy,1 gal,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P003-06,Large Eggs,Good & Gather,Dairy,12 ct,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P004-06,Cheddar Cheese,Good & Gather,Dairy,8 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P005-06,Greek Yogurt,Good & Gather,Dairy,5.3 oz,0.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,5.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P006-06,Butter,Good & Gather,Dairy,16 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P007-06,Bananas,Good & Gather,Produce,1 lb,0.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,5.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P008-06,Gala Apples,Good & Gather,Produce,3 lb,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P009-06,Baby Spinach,Good & Gather,Produce,5 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P010-06,Baby Carrots,Good & Gather,Produce,1 lb,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P011-06,Strawberries,Good & Gather,Produce,1 lb,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P012-06,Blueberries,Good & Gather,Produce,6 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P013-06,Chicken Breast,Good & Gather,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,6.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P014-06,Ground Beef 80/20,Good & Gather,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P015-06,Bacon,Good & Gather,Meat & Seafood,12 oz,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,5.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P016-06,Turkey Breast Slices,Good & Gather,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P017-06,White Bread,Good & Gather,Bakery,20 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P018-06,Whole Wheat Bread,Good & Gather,Bakery,20 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P019-06,Plain Bagels,Good & Gather,Bakery,6 ct,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P020-06,Spaghetti,Good & Gather,Pantry,16 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P021-06,Pasta Sauce,Good & Gather,Pantry,24 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P022-06,Peanut Butter,Good & Gather,Pantry,16 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P023-06,White Rice,Good & Gather,Pantry,2 lb,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P024-06,All Purpose Flour,Good & Gather,Pantry,5 lb,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P025-06,Canned Black Beans,Good & Gather,Pantry,15 oz,0.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P026-06,Canned Corn,Good & Gather,Pantry,15 oz,0.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P027-06,Chicken Broth,Good & Gather,Pantry,32 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P028-06,Rolled Oats,Good & Gather,Breakfast,18 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,5.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P029-06,Honey Nut Cereal,Good & Gather,Breakfast,12 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P030-06,Pancake Mix,Good & Gather,Breakfast,32 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P031-06,Potato Chips,Good & Gather,Snacks,8 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P032-06,Tortilla Chips,Good & Gather,Snacks,10 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P033-06,Chocolate Chip Cookies,Good & Gather,Snacks,13 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P034-06,Pretzels,Good & Gather,Snacks,16 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,5.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P035-06,Vanilla Ice Cream,Good & Gather,Frozen,48 oz,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,6.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,7.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P036-06,Frozen Pepperoni Pizza,Good & Gather,Frozen,20 oz,5.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P037-06,Frozen Broccoli,Good & Gather,Frozen,12 oz,1.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P038-06,Frozen Waffles,Good & Gather,Frozen,10 ct,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P039-06,Orange Juice,Good & Gather,Beverages,52 fl oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P040-06,Cola,Good & Gather,Beverages,2 L,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,5.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,5.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P041-06,Bottled Water,Good & Gather,Beverages,24 ct,4.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,7.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,9.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P042-06,Ground Coffee,Good & Gather,Beverages,12 oz,6.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,3.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P043-06,Ketchup,Good & Gather,Condiments,20 oz,2.49,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,4.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P044-06,Mayonnaise,Good & Gather,Condiments,30 oz,3.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,1.99,USD,synthetic
+S0401,Target,3600 Mall Road,Louisville,KY,USA,P045-06,Yellow Mustard,Good & Gather,Condiments,14 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P001-06,Whole Milk,Good & Gather,Dairy,1 gal,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P002-02,2% Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P002-06,2% Milk,Good & Gather,Dairy,1 gal,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P003-01,Large Eggs,Eggland's Best,Dairy,12 ct,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P003-02,Large Eggs,Vital Farms,Dairy,12 ct,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P003-06,Large Eggs,Good & Gather,Dairy,12 ct,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P004-02,Cheddar Cheese,Kraft,Dairy,8 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P004-06,Cheddar Cheese,Good & Gather,Dairy,8 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P005-06,Greek Yogurt,Good & Gather,Dairy,5.3 oz,0.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P006-01,Butter,Land O Lakes,Dairy,16 oz,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P006-02,Butter,Challenge,Dairy,16 oz,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P006-06,Butter,Good & Gather,Dairy,16 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P007-01,Bananas,Dole,Produce,1 lb,0.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P007-06,Bananas,Good & Gather,Produce,1 lb,0.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P008-06,Gala Apples,Good & Gather,Produce,3 lb,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P009-01,Baby Spinach,Earthbound Farm,Produce,5 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P009-06,Baby Spinach,Good & Gather,Produce,5 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P010-06,Baby Carrots,Good & Gather,Produce,1 lb,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P011-02,Strawberries,Wish Farms,Produce,1 lb,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P011-06,Strawberries,Good & Gather,Produce,1 lb,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P012-01,Blueberries,Driscoll's,Produce,6 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P012-06,Blueberries,Good & Gather,Produce,6 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P013-06,Chicken Breast,Good & Gather,Meat & Seafood,1 lb,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P014-01,Ground Beef 80/20,Laura's Lean,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P014-06,Ground Beef 80/20,Good & Gather,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P015-01,Bacon,Oscar Mayer,Meat & Seafood,12 oz,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,6.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P015-06,Bacon,Good & Gather,Meat & Seafood,12 oz,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P016-02,Turkey Breast Slices,Hillshire Farm,Meat & Seafood,8 oz,5.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P016-06,Turkey Breast Slices,Good & Gather,Meat & Seafood,8 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P017-01,White Bread,Wonder,Bakery,20 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P017-02,White Bread,Sara Lee,Bakery,20 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P017-06,White Bread,Good & Gather,Bakery,20 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P018-01,Whole Wheat Bread,Nature's Own,Bakery,20 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P018-02,Whole Wheat Bread,Sara Lee,Bakery,20 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P018-06,Whole Wheat Bread,Good & Gather,Bakery,20 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P019-06,Plain Bagels,Good & Gather,Bakery,6 ct,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P020-06,Spaghetti,Good & Gather,Pantry,16 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P021-01,Pasta Sauce,Prego,Pantry,24 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P021-02,Pasta Sauce,Ragu,Pantry,24 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P021-06,Pasta Sauce,Good & Gather,Pantry,24 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P022-01,Peanut Butter,Jif,Pantry,16 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P022-02,Peanut Butter,Skippy,Pantry,16 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P022-06,Peanut Butter,Good & Gather,Pantry,16 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P023-02,White Rice,Success,Pantry,2 lb,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P023-06,White Rice,Good & Gather,Pantry,2 lb,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P024-01,All Purpose Flour,Gold Medal,Pantry,5 lb,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P024-06,All Purpose Flour,Good & Gather,Pantry,5 lb,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P025-01,Canned Black Beans,Bush's,Pantry,15 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P025-02,Canned Black Beans,Goya,Pantry,15 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P025-06,Canned Black Beans,Good & Gather,Pantry,15 oz,0.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P026-06,Canned Corn,Good & Gather,Pantry,15 oz,0.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P027-06,Chicken Broth,Good & Gather,Pantry,32 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P028-01,Rolled Oats,Quaker,Breakfast,18 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P028-06,Rolled Oats,Good & Gather,Breakfast,18 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P029-06,Honey Nut Cereal,Good & Gather,Breakfast,12 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P030-01,Pancake Mix,Pearl Milling Company,Breakfast,32 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P030-06,Pancake Mix,Good & Gather,Breakfast,32 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P031-01,Potato Chips,Lay's,Snacks,8 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P031-06,Potato Chips,Good & Gather,Snacks,8 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P032-01,Tortilla Chips,Tostitos,Snacks,10 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P032-06,Tortilla Chips,Good & Gather,Snacks,10 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P033-01,Chocolate Chip Cookies,Chips Ahoy!,Snacks,13 oz,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P033-02,Chocolate Chip Cookies,Tate's,Snacks,13 oz,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P033-06,Chocolate Chip Cookies,Good & Gather,Snacks,13 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P034-01,Pretzels,Snyder's of Hanover,Snacks,16 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P034-02,Pretzels,Rold Gold,Snacks,16 oz,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P034-06,Pretzels,Good & Gather,Snacks,16 oz,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P035-01,Vanilla Ice Cream,Breyers,Frozen,48 oz,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P035-06,Vanilla Ice Cream,Good & Gather,Frozen,48 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,6.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P036-02,Frozen Pepperoni Pizza,Red Baron,Frozen,20 oz,7.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P036-06,Frozen Pepperoni Pizza,Good & Gather,Frozen,20 oz,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P037-02,Frozen Broccoli,Green Giant,Frozen,12 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P037-06,Frozen Broccoli,Good & Gather,Frozen,12 oz,1.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P038-02,Frozen Waffles,Van's,Frozen,10 ct,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P038-06,Frozen Waffles,Good & Gather,Frozen,10 ct,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P039-01,Orange Juice,Tropicana,Beverages,52 fl oz,4.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P039-06,Orange Juice,Good & Gather,Beverages,52 fl oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P040-02,Cola,Pepsi,Beverages,2 L,2.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P040-06,Cola,Good & Gather,Beverages,2 L,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P041-06,Bottled Water,Good & Gather,Beverages,24 ct,4.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P042-01,Ground Coffee,Folgers,Beverages,12 oz,7.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,8.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P042-06,Ground Coffee,Good & Gather,Beverages,12 oz,5.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,3.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P043-06,Ketchup,Good & Gather,Condiments,20 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P044-01,Mayonnaise,Hellmann's,Condiments,30 oz,5.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P044-06,Mayonnaise,Good & Gather,Condiments,30 oz,3.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P045-01,Yellow Mustard,French's,Condiments,14 oz,1.99,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P045-02,Yellow Mustard,Heinz,Condiments,14 oz,2.49,USD,synthetic
+S0402,Target,7311 Jefferson Boulevard,Louisville,KY,USA,P045-06,Yellow Mustard,Good & Gather,Condiments,14 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P001-01,Whole Milk,Horizon Organic,Dairy,1 gal,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P001-02,Whole Milk,Dean's,Dairy,1 gal,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P001-07,Whole Milk,Save A Lot (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P002-01,2% Milk,Fairlife,Dairy,1 gal,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P002-07,2% Milk,Save A Lot (simulated store brand),Dairy,1 gal,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P003-07,Large Eggs,Save A Lot (simulated store brand),Dairy,12 ct,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P004-01,Cheddar Cheese,Tillamook,Dairy,8 oz,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P004-07,Cheddar Cheese,Save A Lot (simulated store brand),Dairy,8 oz,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P005-01,Greek Yogurt,Chobani,Dairy,5.3 oz,0.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P005-02,Greek Yogurt,Fage,Dairy,5.3 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P005-07,Greek Yogurt,Save A Lot (simulated store brand),Dairy,5.3 oz,0.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P006-07,Butter,Save A Lot (simulated store brand),Dairy,16 oz,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P007-02,Bananas,Chiquita,Produce,1 lb,0.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P007-07,Bananas,Save A Lot (simulated store brand),Produce,1 lb,0.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P008-01,Gala Apples,Stemilt,Produce,3 lb,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P008-02,Gala Apples,Organic Girl,Produce,3 lb,4.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P008-07,Gala Apples,Save A Lot (simulated store brand),Produce,3 lb,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P009-02,Baby Spinach,Organicgirl,Produce,5 oz,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P009-07,Baby Spinach,Save A Lot (simulated store brand),Produce,5 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P010-01,Baby Carrots,Bolthouse Farms,Produce,1 lb,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P010-02,Baby Carrots,Grimmway Farms,Produce,1 lb,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P010-07,Baby Carrots,Save A Lot (simulated store brand),Produce,1 lb,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P011-01,Strawberries,Driscoll's,Produce,1 lb,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P011-07,Strawberries,Save A Lot (simulated store brand),Produce,1 lb,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P012-02,Blueberries,Wish Farms,Produce,6 oz,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P012-07,Blueberries,Save A Lot (simulated store brand),Produce,6 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P013-01,Chicken Breast,Tyson,Meat & Seafood,1 lb,4.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P013-02,Chicken Breast,Perdue,Meat & Seafood,1 lb,4.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P013-07,Chicken Breast,Save A Lot (simulated store brand),Meat & Seafood,1 lb,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P014-02,Ground Beef 80/20,Certified Angus Beef,Meat & Seafood,1 lb,5.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P014-07,Ground Beef 80/20,Save A Lot (simulated store brand),Meat & Seafood,1 lb,4.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P015-02,Bacon,Hormel,Meat & Seafood,12 oz,5.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P015-07,Bacon,Save A Lot (simulated store brand),Meat & Seafood,12 oz,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P016-01,Turkey Breast Slices,Oscar Mayer,Meat & Seafood,8 oz,4.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P016-07,Turkey Breast Slices,Save A Lot (simulated store brand),Meat & Seafood,8 oz,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P017-07,White Bread,Save A Lot (simulated store brand),Bakery,20 oz,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P018-07,Whole Wheat Bread,Save A Lot (simulated store brand),Bakery,20 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P019-01,Plain Bagels,Thomas',Bakery,6 ct,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P019-02,Plain Bagels,Lender's,Bakery,6 ct,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P019-07,Plain Bagels,Save A Lot (simulated store brand),Bakery,6 ct,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P020-01,Spaghetti,Barilla,Pantry,16 oz,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P020-02,Spaghetti,Ronzoni,Pantry,16 oz,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P020-07,Spaghetti,Save A Lot (simulated store brand),Pantry,16 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P021-07,Pasta Sauce,Save A Lot (simulated store brand),Pantry,24 oz,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P022-07,Peanut Butter,Save A Lot (simulated store brand),Pantry,16 oz,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P023-01,White Rice,Mahatma,Pantry,2 lb,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P023-07,White Rice,Save A Lot (simulated store brand),Pantry,2 lb,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P024-02,All Purpose Flour,King Arthur,Pantry,5 lb,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P024-07,All Purpose Flour,Save A Lot (simulated store brand),Pantry,5 lb,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P025-07,Canned Black Beans,Save A Lot (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P026-01,Canned Corn,Del Monte,Pantry,15 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P026-02,Canned Corn,Green Giant,Pantry,15 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P026-07,Canned Corn,Save A Lot (simulated store brand),Pantry,15 oz,0.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P027-01,Chicken Broth,Swanson,Pantry,32 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P027-02,Chicken Broth,College Inn,Pantry,32 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P027-07,Chicken Broth,Save A Lot (simulated store brand),Pantry,32 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P028-02,Rolled Oats,Bob's Red Mill,Breakfast,18 oz,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P028-07,Rolled Oats,Save A Lot (simulated store brand),Breakfast,18 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P029-01,Honey Nut Cereal,General Mills,Breakfast,12 oz,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P029-02,Honey Nut Cereal,Post,Breakfast,12 oz,4.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P029-07,Honey Nut Cereal,Save A Lot (simulated store brand),Breakfast,12 oz,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P030-02,Pancake Mix,Krusteaz,Breakfast,32 oz,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P030-07,Pancake Mix,Save A Lot (simulated store brand),Breakfast,32 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P031-02,Potato Chips,Kettle Brand,Snacks,8 oz,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P031-07,Potato Chips,Save A Lot (simulated store brand),Snacks,8 oz,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P032-02,Tortilla Chips,Mission,Snacks,10 oz,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P032-07,Tortilla Chips,Save A Lot (simulated store brand),Snacks,10 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P033-07,Chocolate Chip Cookies,Save A Lot (simulated store brand),Snacks,13 oz,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P034-07,Pretzels,Save A Lot (simulated store brand),Snacks,16 oz,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P035-02,Vanilla Ice Cream,Turkey Hill,Frozen,48 oz,5.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P035-07,Vanilla Ice Cream,Save A Lot (simulated store brand),Frozen,48 oz,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P036-01,Frozen Pepperoni Pizza,DiGiorno,Frozen,20 oz,5.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P036-07,Frozen Pepperoni Pizza,Save A Lot (simulated store brand),Frozen,20 oz,4.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P037-01,Frozen Broccoli,Birds Eye,Frozen,12 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P037-07,Frozen Broccoli,Save A Lot (simulated store brand),Frozen,12 oz,1.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P038-01,Frozen Waffles,Eggo,Frozen,10 ct,3.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P038-07,Frozen Waffles,Save A Lot (simulated store brand),Frozen,10 ct,2.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P039-02,Orange Juice,Simply Orange,Beverages,52 fl oz,4.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P039-07,Orange Juice,Save A Lot (simulated store brand),Beverages,52 fl oz,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P040-01,Cola,Coca-Cola,Beverages,2 L,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P040-07,Cola,Save A Lot (simulated store brand),Beverages,2 L,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P041-01,Bottled Water,Aquafina,Beverages,24 ct,4.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P041-02,Bottled Water,Dasani,Beverages,24 ct,4.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P041-07,Bottled Water,Save A Lot (simulated store brand),Beverages,24 ct,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P042-02,Ground Coffee,Maxwell House,Beverages,12 oz,8.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P042-07,Ground Coffee,Save A Lot (simulated store brand),Beverages,12 oz,5.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P043-01,Ketchup,Heinz,Condiments,20 oz,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P043-02,Ketchup,Hunt's,Condiments,20 oz,2.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P043-07,Ketchup,Save A Lot (simulated store brand),Condiments,20 oz,1.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P044-02,Mayonnaise,Duke's,Condiments,30 oz,5.49,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P044-07,Mayonnaise,Save A Lot (simulated store brand),Condiments,30 oz,3.99,USD,synthetic
+S0501,Save A Lot,4431 Cane Run Road,Louisville,KY,USA,P045-07,Yellow Mustard,Save A Lot (simulated store brand),Condiments,14 oz,1.49,USD,synthetic

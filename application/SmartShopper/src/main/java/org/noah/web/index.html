@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Shopper</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap header-content">
+      <img class="logo" src="/images/logo.png" alt="" width="80" height="80">
+      <div>
+        <p>Louisville Grocery Comparison</p>
+        <h1>Smart Shopper</h1>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <form id="shop" method="post" action="/compare">
+      <section class="card address">
+        <label for="address">Shopping address</label>
+        <input id="address" name="address" type="text" autocomplete="street-address"
+               placeholder="Street address, city, state or ZIP" aria-describedby="address-note"
+               maxlength="200" required>
+        <small id="address-note">Include your city and state or ZIP. Comparing sends this address to the U.S. Census Geocoder.</small>
+      </section>
+      <div class="columns">
+        <section class="card">
+          <h2>Find groceries</h2>
+          <label for="search">Search by item or category</label>
+          <input type="search" id="search" placeholder="Try milk or produce">
+          <p id="no-items" hidden>No matching groceries.</p>
+          <ul id="products" class="products">
+            <!-- ITEMS -->
+          </ul>
+        </section>
+        <section class="card">
+          <h2>Shopping list</h2>
+          <p id="empty">Add groceries to start your list.</p>
+          <ul id="cart" class="cart"></ul>
+          <p id="cart-status" class="visually-hidden" role="status"></p>
+          <button type="submit" class="primary" id="compare" disabled>Compare stores</button>
+        </section>
+      </div>
+    </form>
+    <section class="card" id="results-card" hidden>
+      <h2>Store comparison</h2>
+      <p class="note">Synthetic prices and approximate distances.</p>
+      <div id="results" aria-live="polite"></div>
+    </section>
+    <details class="card project-art">
+      <summary>About Smart Shopper</summary>
+      <img src="/images/infopitch.png" alt="Smart Shopper project overview from the team’s design materials" width="1536" height="1024" loading="lazy">
+    </details>
+  </main>
+</body>
+</html>
