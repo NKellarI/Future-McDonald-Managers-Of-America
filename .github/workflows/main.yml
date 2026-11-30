@@ -1,0 +1,23 @@
+name: Smart Shopper Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build the Java test image
+        working-directory: application/SmartShopper/src/main/java/org/noah
+        run: docker build --target test -t smart-shopper-tests .
+
+      - name: Run the unit tests
+        run: docker run --rm smart-shopper-tests
