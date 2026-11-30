@@ -20,7 +20,7 @@ docker build --target test -t smart-shopper-tests .
 docker run --rm smart-shopper-tests
 ```
 
-The tests cover quantity-adjusted totals, exclusion of stores missing a basket item, and the distance tie-breaker.
+The tests cover quantity-adjusted totals, exclusion of stores missing a basket item, and the distance tie breaker.
 
 ## How it works
 
